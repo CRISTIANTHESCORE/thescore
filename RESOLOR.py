@@ -11,7 +11,7 @@ class AppSistemaAcademico(ctk.CTk):
         super().__init__()
 
         self.title("UNIFRANZ - Gestión Académica y Organización Estudiantil")
-        self.geometry("850x600")
+        self.geometry("1000x800")
         self.resizable(False, False)
 
         # Archivo local JSON para persistencia completa
